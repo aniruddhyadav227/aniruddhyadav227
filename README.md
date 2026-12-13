@@ -46,7 +46,7 @@
 
 ## 🏆 Achievements & Projects
 
-- 🥇 1st Prize — App Development, Code Vertex.
+- 🥇 1st Prize — App Development, Code Vortex Event.
 - 🗺️ Smart Disaster Resources Allocation — a project focused on disaster resource tracking and allocation.
 - 🚀 Exploring new ideas through coding and hackathons.
 
