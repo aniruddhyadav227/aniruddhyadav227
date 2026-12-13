@@ -17,7 +17,7 @@
 - 🎓 I'm a BTech Computer Science Engineering student.
 - 💻 Currently learning C++, Python, SQL and Web Development.
 - 🔐 Interested in Cybersecurity and Software Development.
-- 🏆 Won 1st Prize in App Development at Code Vertex.
+- 🏆 Won 1st Prize in App Development at Code Vortex.
 - 🌍 Worked on a Smart Disaster Resources Allocation project.
 - 🤝 Open to internships, collaboration and learning opportunities.
 - 📚 Believe in continuous learning and consistency.
